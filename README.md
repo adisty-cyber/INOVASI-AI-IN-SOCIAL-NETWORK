@@ -3,8 +3,8 @@
 Proyek UAS Pengantar Kecerdasan Buatan (tema: AI di social network).
 
 ## Deskripsi
-Klasifikasi emosi (anger, fear, happy, love, sadness) dari teks komentar
-menggunakan TF-IDF dengan Naive Bayes, Logistic Regression, dan SVM.
+Media untuk mengklasifikasi emosi (anger, fear, happy, love, sadness) dari teks komentar
+menggunakan TF-IDF dengan Naive Bayes, Logistic Regression, dan SVM. Media ini mempermudah untuk menganalisis emosi dengan mudah dan cepat. Media ini menggunakan pemrograman python via Visual Studio Code.
 
 ## Cara Menjalankan
 ```bash
@@ -25,5 +25,7 @@ Lihat `data/README.md`.
 Model hanya memperkirakan emosi dari teks, bukan membaca perasaan asli seseorang.
 
 ## Anggota Kelompok
-- Nama 1 - tugas
-- Nama 2 - tugas
+1. Adistya Trias Romadhona (21108052610001)
+2. Amel Galuh Lukhita (21108052610012)
+3. Aziz Sugiyantoro Putro (21108052610022)
+4. Chelsea Novita Aulia (21108052610029)
