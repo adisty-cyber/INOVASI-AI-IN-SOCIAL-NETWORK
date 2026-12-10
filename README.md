@@ -3,7 +3,7 @@
 Proyek UAS Pengantar Kecerdasan Buatan (tema: AI di social network).
 
 ## Deskripsi
-Media untuk mengklasifikasi emosi (anger, fear, happy, love, sadness) dari teks komentar
+Sistem ini merupkakan Media untuk mengklasifikasi emosi (anger, fear, happy, love, sadness) dari teks komentar
 menggunakan TF-IDF dengan Naive Bayes, Logistic Regression, dan SVM. Media ini mempermudah untuk menganalisis emosi dengan mudah dan cepat. Media ini menggunakan pemrograman python via Visual Studio Code.
 
 ## Cara Menjalankan
